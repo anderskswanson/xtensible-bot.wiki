@@ -13,7 +13,7 @@ Compatible modules shall provide, in addition to their name, a dictionary of fun
 #### Executing module code
 From a discord client, module code shall be executable by invoking the xtensible-bot:
 
-`!xten <module name> <function name> <arguments...>`
+`!<module name> <function name> <arguments...>`
 
 #### xtensible-bot
 The bot itself shall provide minimal functionality:
